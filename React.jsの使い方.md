@@ -52,8 +52,20 @@ babel をインストール。
 
 ```
 $ npm install --save-dev babel-cli
+$ npm install --save-dev babel-preset-react
+$ npm install --save-dev babel-preset-env
 ```
 package.json の 'devDependencies' に 'babel-cli' が追加されてれば OK。
+
+.babelrc
+```
+{
+    "presets": [
+        "env",
+        "react"
+    ]
+}
+```
 
 package.js
 ```
