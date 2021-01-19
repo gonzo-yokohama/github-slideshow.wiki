@@ -47,16 +47,25 @@ $ <ユーザー作業領域>/my-app/src
 ```
 $ npm start
 ```
+正常に実行されると、以下のようなメッセージが出る。
+```
+Compiled successfully!
+
+You can now view my-app in the browser.
+
+  Local:            http://localhost:3000
+  On Your Network:  http://172.31.29.89:3000
+  
+Note that the development build is not optimized.
+To create a production build, use npm run build.
+```
 
 4. ブラウザから確認
-・コンソールに表示されているアドレスを確認
+・コンソールに表示されているアドレスは、プライベートアドレスのため、接続できない。
+　のみ参照する。
 
-　プライベートアドレスが表示されているので、グローバルアドレスに変換する。
-
+　sshで接続したときのアドレスと、portを指定してブラウザを開く
 　　例）
-    
-
-・ブラウザの起動
   http://18.183.118.116:3000
 
 ## ＪＳＸコンパイル環境
