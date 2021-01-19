@@ -41,6 +41,9 @@ $ cp -R /sample/reactjs/my-app <ユーザー作業領域>/
 2. ソースの作成
 ```
 $ <ユーザー作業領域>/my-app/src
+サンプルソースを使いたいとき
+$ rm <ユーザー作業領域>/my-app/src/*
+$ cp /sample/reactjs/my-app/src_tutorial/* /src
 ```
 
 3. ジョブの起動
@@ -65,63 +68,6 @@ To create a production build, use npm run build.
 * sshで接続したときのアドレスと、portを指定してブラウザを開く
 * 例）
   http://18.183.118.116:3000
-
-## ＪＳＸコンパイル環境
-* Babel環境（インストール済）
-公式サイトの Setup のページを参考にやります。
-
-とりあえず npm init しておきます。
-
-質問は全部 y で。
-
-```
-$ npm init
-```
-babel をインストール。
-
-```
-$ npm install --save-dev babel-cli
-$ npm install --save-dev babel-preset-react
-$ npm install --save-dev babel-preset-env
-```
-package.json の 'devDependencies' に 'babel-cli' が追加されてれば OK。
-
-.babelrc
-```
-{
-    "presets": [
-        "env",
-        "react"
-    ]
-}
-```
-
-package.js
-```
-  ...
-  "devDependencies": {
-    "babel-cli": "^6.9.0"
-  },
-  ...
-```
-package.json の 'scripts' を下記のように変更します。
-
-package.js
-```  ...
-  "scripts": {
-    "build": "babel src -d lib"
-  },
-  ...
-```
-ちなみにこれは 'src' ディレクトリにあるものをまとめてコンパイルして、libディレクトリに出力するという意味。
--d オプションは出力先を指定するオプションです。
-
-これで下記コマンドを叩けば build が走ります。
-
-```
-$ npm run build
-```
-lib/ にファイルが生成されたら OK。
 
 
 # 参考サイト
