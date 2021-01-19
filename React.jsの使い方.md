@@ -43,7 +43,7 @@ $ cp -R /sample/reactjs/my-app <ユーザー作業領域>/
 $ <ユーザー作業領域>/my-app/src
 サンプルソースを使いたいとき
 $ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/my-app/src_tutorial/* /src
+$ cp /sample/reactjs/my-app/src_tutorial/* <ユーザー作業領域>/my-app/src
 ```
 
 3. ジョブの起動
