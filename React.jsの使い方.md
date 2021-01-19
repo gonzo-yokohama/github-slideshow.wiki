@@ -25,20 +25,42 @@ Chrome, Firefox などで動作します。IE8 で一部機能、IE9 で制限�
 # 前提知識
 * HTML,Javascriptをある程度理解していること
 
-# 必要な環境
-* htmlのヘッダへの記載
+# 用意している環境
+## react-app環境
+### アプリのインストール(インストール済なので、不要)
 ```
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>HelloWorld</title>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.4.2/react.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.4.2/react-dom.js"></script>
-  </head>
+$ npx create-react-app my-app
 ```
-# インストール
-* ＪＳＸを使用する場合、コンパイル環境が必要
-　　Babel をインストール場合
+
+### 使い方
+1. ファイルのコピー
+```
+$ cp -R /sample/reactjs/my-app <ユーザー作業領域>/ 
+```
+
+2. ソースの作成
+```
+$ <ユーザー作業領域>/my-app/src
+```
+
+3. ジョブの起動
+```
+$ npm start
+```
+
+4. ブラウザから確認
+・コンソールに表示されているアドレスを確認
+
+　プライベートアドレスが表示されているので、グローバルアドレスに変換する。
+
+　　例）
+    
+
+・ブラウザの起動
+  http://18.183.118.116:3000
+
+## ＪＳＸコンパイル環境
+* Babel環境（インストール済）
 公式サイトの Setup のページを参考にやります。
 
 とりあえず npm init しておきます。
