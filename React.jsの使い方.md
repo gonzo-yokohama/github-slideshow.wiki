@@ -26,6 +26,8 @@ Chrome, Firefox などで動作します。IE8 で一部機能、IE9 で制限�
 * HTML,Javascriptをある程度理解していること
 
 # 用意している環境
+## Node.js環境
+* インストール済
 ## react-app環境
 ### アプリのインストール(インストール済なので、不要)
 ```
@@ -41,9 +43,19 @@ $ cp -R /sample/reactjs/my-app <ユーザー作業領域>/
 2. ソースの作成
 ```
 $ <ユーザー作業領域>/my-app/src
-サンプルソースを使いたいとき
+
+・デフォルトソースを使いたいとき
+$ rm <ユーザー作業領域>/my-app/src/*
+$ cp /sample/reactjs/my-app/src_default/* <ユーザー作業領域>/my-app/src
+
+・ファーストステップソースを使いたいとき
+$ rm <ユーザー作業領域>/my-app/src/*
+$ cp /sample/reactjs/my-app/src_first/* <ユーザー作業領域>/my-app/src
+
+・デフォルトソースを使いたいとき
 $ rm <ユーザー作業領域>/my-app/src/*
 $ cp /sample/reactjs/my-app/src_tutorial/* <ユーザー作業領域>/my-app/src
+
 ```
 
 3. ジョブの起動
@@ -71,17 +83,13 @@ To create a production build, use npm run build.
 
 
 # 参考サイト
+## React Top
 https://ja.reactjs.org/
-https://qiita.com/tomzoh/items/7fabe7cb57dd96425867
-https://www.casleyconsulting.co.jp/blog/engineer/260/
-http://www.tohoho-web.com/ex/react.html
-https://ja.wikipedia.org/wiki/React
-https://html5experts.jp/hokaccha/13301/
-https://www.willstyle.co.jp/blog/268/
-https://qiita.com/tanaka0325/items/f0d217e4e967286046a0
+
+## React Tutorial
+https://ja.reactjs.org/tutorial/tutorial.html
 
 # 参考書籍
-reactビギナーズガイド: コンポーネントベースのフロントエンド開発入門（O'Reilly Japan）
-作りながら学ぶReact入門
+* reactビギナーズガイド: コンポーネントベースのフロントエンド開発入門（O'Reilly Japan）
 
 以上
