@@ -46,15 +46,15 @@ $ <ユーザー作業領域>/my-app/src
 
 ・デフォルトソースを使いたいとき
 $ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/my-app/src_default/* <ユーザー作業領域>/my-app/src
+$ cp /sample/reactjs/src_default/* <ユーザー作業領域>/my-app/src
 
 ・ファーストステップソースを使いたいとき
 $ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/my-app/src_first/* <ユーザー作業領域>/my-app/src
+$ cp /sample/reactjs/src_first/* <ユーザー作業領域>/my-app/src
 
 ・デフォルトソースを使いたいとき
 $ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/my-app/src_tutorial/* <ユーザー作業領域>/my-app/src
+$ cp /sample/reactjs/src_tutorial/* <ユーザー作業領域>/my-app/src
 
 ```
 
