@@ -78,7 +78,7 @@ To create a production build, use npm run build.
 
 4. ブラウザから確認
 * Cloud9の場合  
-   PreviewタブのPreview run applicationを開く
+   PreviewタブのPreview Running Applicationを開く
 
 * Cloud9以外の場合  
    コンソールに表示されているアドレスは、プライベートアドレスのため、接続できない。  
