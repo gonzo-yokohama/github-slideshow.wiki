@@ -80,7 +80,7 @@ To create a production build, use npm run build.
 * Cloud9の場合  
    PreviewタブのPreview run applicationを開く
 
-* Cloud9以外の場合
+* Cloud9以外の場合  
    コンソールに表示されているアドレスは、プライベートアドレスのため、接続できない。  
    sshで接続したときのアドレスと、portを指定してブラウザを開く  
   例）  
