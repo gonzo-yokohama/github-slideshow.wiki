@@ -42,19 +42,20 @@ $ cp -R /sample/reactjs/my-app <ユーザー作業領域>/
 
 2. ソースの作成
 ```
-$ <ユーザー作業領域>/my-app/src
+$ cd <ユーザー作業領域>
+$ git clone  https://github.com/gonzo-yokohama/reactjs_sample.git  
+
+$ cd <ユーザー作業領域>/my-app/src/
+$ rm *
 
 ・デフォルトソースを使いたいとき
-$ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/src_default/* <ユーザー作業領域>/my-app/src
+$ cp <ユーザー作業領域>/reactjs_sample/src_sample/src_default/* .
 
 ・ファーストステップソースを使いたいとき
-$ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/src_first/* <ユーザー作業領域>/my-app/src
+$ cp <ユーザー作業領域>/reactjs_sample/src_sample/src_first/* .
 
-・デフォルトソースを使いたいとき
-$ rm <ユーザー作業領域>/my-app/src/*
-$ cp /sample/reactjs/src_tutorial/* <ユーザー作業領域>/my-app/src
+・チュートリアルソースを使いたいとき
+$ cp <ユーザー作業領域>/reactjs_sample/src_sample/src_tutorial/* .
 
 ```
 
