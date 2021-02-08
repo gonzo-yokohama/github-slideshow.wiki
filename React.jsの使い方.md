@@ -61,30 +61,37 @@ $ cp <ユーザー作業領域>/reactjs_sample/src_sample/src_tutorial/* .
 
 3. ジョブの起動
 ```
+グローバルアドレスの取得
+$ curl inet-ip.info
+18.181.XX.XXX
+
+ジョブの起動
 $ npm start
 ```
 正常に実行されると、以下のようなメッセージが出る。
 ```
-Compiled successfully!
+<port8080が使用されているとき>
+Would you like to run the app on another port instead? › (Y/n)
 
 You can now view my-app in the browser.
 
-  Local:            http://localhost:3000
-  On Your Network:  http://172.31.29.89:3000
-  
+  Local:            http://localhost:8081
+  On Your Network:  http://172.31.26.147:8081
+
 Note that the development build is not optimized.
 To create a production build, use npm run build.
+
 ```
 
 4. ブラウザから確認
-* Cloud9の場合  
+* Cloud9で8080の場合  
    PreviewタブのPreview Running Applicationを開く
 
 * Cloud9以外の場合  
    コンソールに表示されているアドレスは、プライベートアドレスのため、接続できない。  
    sshで接続したときのアドレスと、portを指定してブラウザを開く  
   例）  
-  http://18.183.118.116:3000
+  http://18.181.XX.XXX:8081
 
 
 # 参考サイト
